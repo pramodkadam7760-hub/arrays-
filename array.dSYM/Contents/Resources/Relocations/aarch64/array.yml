@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/pramodkadam/Documents/GITHUB REPO/array/array'
+relocations:     []
+...
